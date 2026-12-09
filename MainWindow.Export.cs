@@ -617,7 +617,7 @@ public sealed partial class MainWindow
         var dlg = new SaveFileDialog
         {
             FileName = $"{Path.GetFileNameWithoutExtension(info.Path)}_{Stamp(start)}_{Stamp(end)}{ext}",
-            InitialDirectory = Directory.Exists(_cfg.SaveDir) ? _cfg.SaveDir : Path.GetDirectoryName(info.Path),
+            InitialDirectory = Path.GetDirectoryName(info.Path),
             Filter = $"{what} (*{ext})|*{ext}|{Loc.P("Все файлы", "All files")}|*.*",
             DefaultExt = ext,
             AddExtension = true,
@@ -641,7 +641,6 @@ public sealed partial class MainWindow
             Say(Loc.P("Фрагмент нельзя записать поверх исходного файла", "The clip cannot overwrite the source file"));
             return;
         }
-        _cfg.SaveDir = Path.GetDirectoryName(output);
 
         var args = Media.ExportArgs(info, start, end, options, output);
         double len = end - start;
