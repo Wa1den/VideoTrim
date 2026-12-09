@@ -10,7 +10,6 @@ namespace VideoTrim;
 public sealed class Config
 {
     public string? OpenDir { get; set; }
-    public string? SaveDir { get; set; }
     public bool CopyStreams { get; set; }
     public string? Encoder { get; set; }
     public bool ByQuality { get; set; }
