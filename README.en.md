@@ -2,6 +2,8 @@
 
 *[Русский](README.md)*
 
+[![Donate](https://img.shields.io/badge/Donate-Tribute-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://web.tribute.tg/d/WaG)
+
 Cuts a clip out of a video through ffmpeg. Resolution, frame rate, codec and bitrate stay as
 in the source by default and can be changed.
 
